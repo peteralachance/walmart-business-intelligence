@@ -1,0 +1,29 @@
+name: 'walmart_business_intelligence'
+version: '1.0.0'
+config-version: 2
+
+profile: 'walmart-bi'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  walmart_business_intelligence:
+    staging:
+      +schema: SILVER
+      +materialized: view
+
+    intermediate:
+      +schema: SILVER
+      +materialized: view
+
+    marts:
+      +schema: GOLD

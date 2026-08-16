@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: walmart_bronze
+    database: WALMART_BI_DB
+    schema: BRONZE
+
+    tables:
+      - name: department_raw
+        identifier: DEPARTMENT_RAW
+
+      - name: stores_raw
+        identifier: STORES_RAW
+
+      - name: fact_raw
+        identifier: FACT_RAW

@@ -1,0 +1,7 @@
+pandas
+numpy
+plotly
+snowflake-connector-python
+cryptography
+statsmodels
+kaleido

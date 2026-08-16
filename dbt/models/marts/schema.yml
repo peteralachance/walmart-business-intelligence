@@ -1,0 +1,83 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: "Date dimension containing one row per unique business date."
+
+    columns:
+      - name: date_id
+        data_tests:
+          - not_null
+          - unique
+
+      - name: store_date
+        data_tests:
+          - not_null
+          - unique
+
+      - name: is_holiday
+        data_tests:
+          - not_null
+
+
+  - name: dim_store
+    description: "Store and department dimension containing one row per store-department combination."
+
+    columns:
+      - name: store_dept_key
+        data_tests:
+          - not_null
+          - unique
+
+      - name: store_id
+        data_tests:
+          - not_null
+
+      - name: dept_id
+        data_tests:
+          - not_null
+
+      - name: store_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['A', 'B', 'C']
+
+      - name: store_size
+        data_tests:
+          - not_null
+
+
+  - name: fact_sales
+    description: "SCD2 sales fact table containing weekly sales and related economic and store measures."
+
+    columns:
+      - name: fact_key
+        data_tests:
+          - not_null
+
+      - name: store_id
+        data_tests:
+          - not_null
+
+      - name: dept_id
+        data_tests:
+          - not_null
+
+      - name: date_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_id
+
+      - name: store_weekly_sales
+        data_tests:
+          - not_null
+
+      - name: vrsn_start_date
+        data_tests:
+          - not_null
+          

@@ -1,0 +1,23 @@
+snapshots:
+  - name: sales_fact_snapshot
+    relation: ref('int_sales_fact')
+
+    config:
+      schema: SILVER
+      unique_key: fact_key
+      strategy: check
+
+      check_cols:
+        - weekly_sales
+        - temperature
+        - fuel_price
+        - markdown1
+        - markdown2
+        - markdown3
+        - markdown4
+        - markdown5
+        - cpi
+        - unemployment
+        - is_holiday
+        - store_size
+        
