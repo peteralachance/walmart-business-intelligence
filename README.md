@@ -16,7 +16,7 @@ Beyond producing analytical results, the project emphasizes reproducibility, dim
 
 ## Quick Links
 
-* **GitHub Repository:** *Link will be added after repository publication.*
+* **GitHub Repository:** https://github.com/peteralachance/walmart-business-intelligence
 * **Analytical Report:** [`documentation/BI_Walmart Sales Performance - Analytical Report.pdf`](documentation/BI_Walmart%20Sales%20Performance%20-%20Analytical%20Report.pdf)
 * **Python Analysis:** [`analysis/walmart_bi_analysis.py`](analysis/walmart_bi_analysis.py)
 * **Snowflake SQL:** [`sql/`](sql/)
@@ -609,7 +609,11 @@ The repository's `images/` directory contains the curated static figures used in
 
 ### 7. Review the Analytical Report
 
-The completed analytical report is available at:
+The completed analytical report is available in the repository at:
+
+**[Walmart Sales Performance Analytical Report](documentation/BI_Walmart%20Sales%20Performance%20-%20Analytical%20Report.pdf)**
+
+For users working from a local clone, the file is located at:
 
 ```text
 documentation/BI_Walmart Sales Performance - Analytical Report.pdf
